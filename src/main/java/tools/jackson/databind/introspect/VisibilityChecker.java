@@ -263,10 +263,7 @@ public class VisibilityChecker
      * specified minimum visibility level for creator methods
      * (constructors, factory methods)
      *<p>
-     * Implicit single-scalar-argument constructors, such as constructors accepting
-     * {@code String} or {@code long}, use {@link #withScalarConstructorVisibility}.
-     * See {@link tools.jackson.databind.cfg.MapperBuilder#changeDefaultVisibility}
-     * for an example that allows private scalar constructors in Jackson 3.
+     * For implicit scalar constructors, use {@link #withScalarConstructorVisibility}.
      */
     public VisibilityChecker withCreatorVisibility(Visibility v) {
         if (v == Visibility.DEFAULT) v = DEFAULT._creatorMinLevel;
@@ -276,12 +273,9 @@ public class VisibilityChecker
     }
 
     /**
-     * Sets the minimum visibility for implicit single-argument scalar
-     * constructors, such as constructors that accept a {@code long}.
-     * The default is {@link Visibility#NON_PRIVATE}. Use {@link Visibility#ANY}
-     * to allow private scalar constructors.
+     * Sets the minimum visibility for implicit scalar constructors.
+     * The default threshold is {@link Visibility#NON_PRIVATE}.
      *
-     * @see #withCreatorVisibility
      * @see tools.jackson.databind.cfg.MapperBuilder#changeDefaultVisibility
      *
      * @since 3.0

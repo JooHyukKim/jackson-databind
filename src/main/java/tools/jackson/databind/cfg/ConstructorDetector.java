@@ -10,13 +10,8 @@ import tools.jackson.databind.util.ClassUtil;
  * Defines the API for handlers, a pre-defined set of standard instances
  * and methods for constructing alternative configurations.
  *<p>
- * Constructor visibility is configured through {@link MapperBuilder#changeDefaultVisibility}
- * or {@link com.fasterxml.jackson.annotation.JsonAutoDetect}. In Jackson 3,
- * implicit single-scalar-argument constructors have their own visibility setting,
- * {@link tools.jackson.databind.introspect.VisibilityChecker#withScalarConstructorVisibility},
- * which defaults to {@link com.fasterxml.jackson.annotation.JsonAutoDetect.Visibility#NON_PRIVATE}.
- * See {@link MapperBuilder#changeDefaultVisibility} for a configuration example
- * that allows private scalar constructors.
+ * For constructor visibility configuration, see
+ * {@link MapperBuilder#changeDefaultVisibility}.
  *
  * @since 2.12
  */
