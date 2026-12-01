@@ -37,7 +37,7 @@ public class TestAutoDetect extends DatabindTestUtil
         private PrivateBeanNonAnnotated(String a) { this.a = a; }
     }
 
-    // [databind#6144] 20-Nov-2026: Private scalar and default constructors
+    // [databind#6144] 20-Nov-2026: Private scalar constructor with a public default constructor
     static class PrivateLong6144Bean {
         long _value;
 
