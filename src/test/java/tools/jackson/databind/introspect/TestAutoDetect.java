@@ -159,7 +159,8 @@ public class TestAutoDetect extends DatabindTestUtil
     @Test
     public void scalarVisibilityAllowsPrivateLongConstructor6144()
     {
-        assertThrows(JacksonException.class, () -> MAPPER.readValue("2", PrivateLong6144Bean.class));
+        assertThrows(JacksonException.class,
+                () -> MAPPER.readValue("2", PrivateLong6144Bean.class));
 
         ObjectMapper mapper = jsonMapperBuilder()
                 .changeDefaultVisibility(vc -> vc.withScalarConstructorVisibility(Visibility.ANY))
